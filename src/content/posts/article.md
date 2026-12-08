@@ -1,14 +1,14 @@
 ---
-title: 第一阶段学习2
-published: 2026-12-07
+title: 知乎文档转化markdown
+published: 2026-12-08
 pinned: false
 description: 一个简明的 Markdown 博客示例。
 tags: [Markdown, 文章示例]
-category: 工作
+category: 知乎
 licenseName: "未授权"
 author: 小米粥
 slug: markdown-tutorial
-series: "试用期第一阶段学习"
+series: "1"
 seriesOrder: 1
 ---
 
