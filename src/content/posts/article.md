@@ -7,7 +7,7 @@ tags: [Markdown, 文章示例]
 category: 工作
 licenseName: "未授权"
 author: 小米粥
-slug: markdown-tutorial
+slug: markdown-2
 series: "试用期第一阶段学习"
 seriesOrder: 2
 ---
