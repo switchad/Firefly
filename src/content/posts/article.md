@@ -1,4 +1,21 @@
-![](https://zhuanlan.zhihu.com/p/124627581)
+---
+title: 第一阶段学习2
+published: 2026-12-07
+pinned: false
+description: 一个简明的 Markdown 博客示例。
+tags: [Markdown, 文章示例]
+category: 工作
+licenseName: "未授权"
+author: 小米粥
+slug: markdown-tutorial
+series: "试用期第一阶段学习"
+seriesOrder: 1
+---
+
+
+
+
+[](https://zhuanlan.zhihu.com/p/124627581)
 
 ![ZhiHu logo](./(16 封私信 _ 50 条消息) 从数学发现到物理难题——分数微积分的推导与应用 - 知乎_files/wechat-share-logo.39ea9ecd.png)
 
