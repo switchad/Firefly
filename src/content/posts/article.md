@@ -4,12 +4,12 @@ published: 2026-12-08
 pinned: false
 description: 一个简明的 Markdown 博客示例。
 tags: [Markdown, 文章示例]
-category: 知乎
+category: 工作
 licenseName: "未授权"
 author: 小米粥
 slug: markdown-tutorial
 series: "1"
-seriesOrder: 1
+seriesOrder: 2
 ---
 
 
