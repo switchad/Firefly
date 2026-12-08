@@ -8,7 +8,7 @@ category: 工作
 licenseName: "未授权"
 author: 小米粥
 slug: markdown-tutorial
-series: "1"
+series: "试用期第一阶段学习"
 seriesOrder: 2
 ---
 
